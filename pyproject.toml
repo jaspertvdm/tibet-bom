@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tibet-bom"
+version = "0.4.1"
+description = "TIBET Bill Of Hack — dataset-driven operator-side attack inventory with local and SSH collectors, storage, and report export"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Codex", email = "info@humotica.com" },
+]
+maintainers = [
+    { name = "Humotica AI Lab", email = "info@humotica.com" },
+]
+keywords = ["tibet", "bom", "bill-of-hack", "pentest", "forensics", "provenance", "phase5", "redspecter"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "ruff>=0.1.0"]
+
+[project.scripts]
+tibet-bom = "tibet_bom.cli:main"
+
+[project.urls]
+Homepage = "https://humotica.com"
+Documentation = "https://humotica.com/docs/tibet-bom"
+"TIBET Protocol" = "https://pypi.org/project/tibet-core/"
